@@ -23,3 +23,4 @@ Veri setleri saatlik toplamlardan oluşur ve kişisel veri içermez.
 ## Lab kopyası
 
 Lab kopyası eğitim için yeniden düzenlendi ve gzip ile sıkıştırıldı. Satır sayıları ve toplamlar bu nedenle portaldaki dosyalarla birebir örtüşmeyebilir. Kolon adları ve kolon sırası kaynak dosyalarla aynı kalır.
+make sql
