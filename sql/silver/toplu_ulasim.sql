@@ -13,7 +13,7 @@ SELECT * EXCLUDE (number_of_passage, number_of_passenger, _kaynak_dosya, _yuklem
 FROM lake.bronze.toplu_ulasim
 GROUP BY ALL;
 
--- 2. Tekrar gönderilen günlerin toplamları ikiye bölünür
+-- 2. Tekrar gönderilen günlerin toplamları ikiye bölünür"
 UPDATE lake.silver.toplu_ulasim
 SET number_of_passage = number_of_passage // 2,
     number_of_passenger = number_of_passenger // 2
