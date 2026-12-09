@@ -61,19 +61,4 @@ ON h.DATE_TIME = k.DATE_TIME AND h.GEOHASH = k.GEOHASH
 WHEN MATCHED AND k._cekim_zamani > h._cekim_zamani THEN UPDATE BY NAME 
 WHEN NOT MATCHED THEN INSERT BY NAME;
 
--- Adım 5: kontrol. Güne göre satır ve araç sayısı.
--- Adım 5.1: Dönemlere göre satır sayısı ve araç toplamı
-SELECT
-    CASE
-        WHEN DATE_TIME < TIMESTAMP '2024-02-01' THEN 'Ocak'
-        ELSE day(DATE_TIME) || ' Şubat'
-    END AS donem,
-    count(*) AS satir_sayisi,
-    sum(NUMBER_OF_VEHICLES) AS arac_toplami
-FROM lake.silver.trafik
-GROUP BY ALL
-ORDER BY min(DATE_TIME);
 
--- Adım 5.2: Tablonun snapshot sayısı
-SELECT count(*) AS snapshot_sayisi
-FROM iceberg_snapshots('lake.silver.trafik');
