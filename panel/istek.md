@@ -2,9 +2,15 @@
 
 ## Bulgum
 
-① Panelde baktığım sayfanın adresi:
-② Orada gördüğüm şey:
-③ Nedeni (tahminse "tahmin" yazdım, doğruladıysam kaynağını yazdım):
+① Panelde baktığım sayfanın adresi: .../kesfet.html#hat-M4:Hastane – Adliye
+② Orada gördüğüm şey: M4'ün Hastane – Adliye durağında hafta içi olağan bir günde yaklaşık 15 bin geçiş var; hafta sonu bu sayı yaklaşık 5 bin civarına inerek yarıdan fazla düşüyor.
+③ Nedeni (tahminse "tahmin" yazdım, doğruladıysam kaynağını yazdım): Hastane ve adliye çevresindeki iş yoğunluğunun hafta sonu azalması (tahmin).
+
+① Panelde baktığım sayfanın adresi: .../kesfet.html#hat-M4:Hastane – Adliye
+② Orada gördüğüm şey: M4 (Kadıköy – Sabiha Gökçen Havalimanı) hattındaki tüm istasyonlar karşılaştırıldığında hafta içi ile hafta sonu arasındaki en sert düşüş Hastane – Adliye durağında görülüyor; geçişler hafta sonu neredeyse üçte birine iniyor.
+③ Nedeni (tahminse "tahmin" yazdım, doğruladıysam kaynağını yazdım): Hastane ve adliye çevresindeki iş yoğunluğunun hafta sonu azalması (tahmin).
+
+
 
 Adresin sonu neye baktığımı söyler: #hat-M2 M2 hattı, #hat-M2:Taksim M2'nin Taksim istasyonu, #kopru-1 köprüler listesindeki ilk köprü. Adresteki %C5%9F gibi parçalar kodlanmış Türkçe harflerdir.
 
